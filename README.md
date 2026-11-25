@@ -1,5 +1,5 @@
-# Datenschutzerklärung für Oratrek
-**Stand: 11. November 2026**
+# Datenschutzerklärung für oratrek
+**Stand: 24. November 2026**
 
 ---
 
@@ -17,13 +17,14 @@ Die App ist **offline-zentriert**. Online-Verbindungen werden nur für notwendig
 ### 2.1 Verarbeitete Datenkategorien
 - **Lokale Aktivitätsdaten**: GPS-Positionen, Zeitstempel, Distanz, Geschwindigkeit, Höhenmeter, Sensorwerte (nur lokal als `.fit`-Dateien gespeichert).
 - **Importierte Routen**: GPX-Dateien werden nur auf dem Gerät verarbeitet und nicht übertragen.
+- **Importierte Aktivitäten**: FIT- und GPX-Dateien, die Sie von Ihrem Gerät importieren, werden nur auf dem Gerät verarbeitet und nicht übertragen.
 - **Technische Metadaten**: IP-Adresse, Geräteinformationen, App-Version, Zeitstempel (bei Karten-Downloads, der Prüfung auf neue Kartendaten beim App-Start, Crashlytics/Analytics).
-- **Optionale Daten**: Aktivitätsdaten (`.fit`-Datei mit GPS-Track, Zeitstempeln und Sensorwerten sowie der Aktivitätsname) für Intervals.icu, nur nach manueller Verknüpfung mit Ihrem persönlichen API-Key. Der API-Key wird verschlüsselt auf dem Gerät gespeichert. Nach der Verknüpfung ruft die App außerdem von Intervals.icu ab: geplante Rad-Trainings aus Ihrem Kalender (vom Vortag bis sieben Tage voraus, beim Öffnen der Trainingsauswahl) sowie FTP und Körpergewicht aus Ihrem Profil (wenn Sie im Aktivitätsprofil „Von Intervals.icu übernehmen“ wählen oder Indoor einstellen und die Felder leer sind). Diese Daten werden nur auf dem Gerät gespeichert; das Gewicht wird zusätzlich per Bluetooth an Ihren Rollentrainer übertragen.
+- **Optionale Daten**: Aktivitätsdaten (`.fit`-Datei mit GPS-Track, Zeitstempeln und Sensorwerten sowie der Aktivitätsname) für Intervals.icu, nur nach manueller Verknüpfung mit Ihrem persönlichen API-Key. Der API-Key wird verschlüsselt auf dem Gerät gespeichert. Nach der Verknüpfung ruft die App außerdem von Intervals.icu ab: geplante Rad-Trainings aus Ihrem Kalender (vom Vortag bis sieben Tage voraus, beim Öffnen der Trainingsauswahl) sowie FTP und Körpergewicht aus Ihrem Profil (wenn Sie im Aktivitätsprofil „Von Intervals.icu übernehmen“ wählen oder Indoor einstellen und die Felder leer sind). Diese Daten werden nur auf dem Gerät gespeichert; das Gewicht wird zusätzlich per Bluetooth an Ihren Rollentrainer übertragen. Wenn Sie in einem Radprofil die „Trainingsfunktionen“ einschalten, ruft die App außerdem FTP, maximale Herzfrequenz sowie Herzfrequenz- und Leistungszonen aus Ihren Rad-Einstellungen bei Intervals.icu ab (wenn Sie „Von Intervals.icu übernehmen“ wählen, und einmal je App-Start vor einer Aufzeichnung, um Ihnen Abweichungen anzuzeigen; übernommen werden sie nur, wenn Sie zustimmen). Wenn Sie „Aktivitäten importieren“ und „Aus Intervals.icu“ wählen, ruft die App die Liste Ihrer Aktivitäten im gewählten Zeitraum ab (Name, Datum, Sportart, Distanz, Dauer) und für die Aktivitäten, die Sie auswählen, deren `.fit`-Datei mit GPS-Track, Zeitstempeln und Sensorwerten. Auch diese Daten werden nur auf dem Gerät gespeichert; importierte Aktivitäten lädt die App nicht zu Intervals.icu hoch.
 
 ### 2.2 Zwecke der Verarbeitung
 - Bereitstellung der Kernfunktionen (Aktivitätsaufzeichnung, Offline-Navigation, Kartenverwaltung).
 - Stabilität und Fehlerbehebung (Crashlytics/Analytics, nur nach Opt-In).
-- Optionale Datenübermittlung an Intervals.icu und Übernahme geplanter Trainings, der FTP und des Gewichts von Intervals.icu (nur nach aktiver Verknüpfung).
+- Optionale Datenübermittlung an Intervals.icu und Übernahme geplanter Trainings, der FTP, des Gewichts, der maximalen Herzfrequenz, der Zonen und ausgewählter Aktivitäten von Intervals.icu (nur nach aktiver Verknüpfung).
 - Netz- und Infrastrukturabrufe (Karten-Downloads, Prüfung auf neue Kartendaten).
 
 ---
@@ -41,7 +42,7 @@ Die App ist **offline-zentriert**. Online-Verbindungen werden nur für notwendig
 |--------------------|--------------------------------|-------------------------------------|-------------------|
 | Cloudflare (USA/EU-Edge) | CDN für Kartendateien          | Berechtigte Interessen (Art. 6 Abs. 1 f) | Ja (DPF/Standardvertragsklauseln) |
 | Google (Firebase)  | Crashlytics/Analytics (Opt-In) | Einwilligung (Art. 6 Abs. 1 a)      | Ja (DPF/Standardvertragsklauseln) |
-| intervals.icu Ltd. (Vereinigtes Königreich) | Upload von Aktivitäten, Abruf geplanter Trainings, FTP und Gewicht | Einwilligung (Art. 6 Abs. 1 a) | Ja (nur nach Nutzerzustimmung, siehe Abschnitt 5) |
+| intervals.icu Ltd. (Vereinigtes Königreich) | Upload von Aktivitäten, Abruf geplanter Trainings, FTP, Gewicht, maximaler Herzfrequenz, Zonen und ausgewählter Aktivitäten | Einwilligung (Art. 6 Abs. 1 a) | Ja (nur nach Nutzerzustimmung, siehe Abschnitt 5) |
 
 - **Auftragsverarbeitung**: Mit allen Auftragsverarbeitern bestehen Vertragsverarbeitungsverträge (Art. 28 DSGVO).
 - **Intervals.icu**: Agiert als eigenständiger Verantwortlicher (intervals.icu Ltd., 71-75 Shelton Street, Covent Garden, London WC2H 9JQ, Vereinigtes Königreich). Es gilt zusätzlich die Datenschutzerklärung von Intervals.icu.
@@ -55,7 +56,7 @@ Die App ist **offline-zentriert**. Online-Verbindungen werden nur für notwendig
 ---
 
 ## 6. Speicherdauer
-- **Lokale Daten** (`.fit`-Dateien, Aktivitätsprofile mit FTP und Gewicht): Bis zur Löschung durch den Nutzer.
+- **Lokale Daten** (`.fit`-Dateien, auch importierter Aktivitäten, Aktivitätsprofile mit FTP, Gewicht, maximaler Herzfrequenz und Zonen): Bis zur Löschung durch den Nutzer.
 - **Zwischengespeicherte geplante Trainings**: Bis zum nächsten Abruf oder zur Deinstallation der App; das Trennen der Verbindung löscht sie nicht.
 - **Intervals.icu**: Gemäß der Datenschutzerklärung von Intervals.icu. Hochgeladene Aktivitäten können Sie in Ihrem Intervals.icu-Konto löschen. Das Trennen der Verbindung in der App löscht nur den gespeicherten API-Key.
 - **Server-Logs** (Cloudflare): 14 Tage.
@@ -66,7 +67,7 @@ Die App ist **offline-zentriert**. Online-Verbindungen werden nur für notwendig
 ## 7. App-Berechtigungen
  | Berechtigung       | Zweck                          | Rechtsgrundlage                     |
  |--------------------|--------------------------------|-------------------------------------|
- | Standort           | Aktivitätsaufzeichnung, Navigation | Vertragserfüllung (Art. 6 Abs. 1 b) |
+ | Standort           | Aufzeichnung draußen, Navigation, eigene Position im Planer, Routen in der Nähe; bis Android 11 auch die Suche nach Bluetooth-Sensoren. Eine Indoor-Aufzeichnung fragt nicht nach dem Standort. | Vertragserfüllung (Art. 6 Abs. 1 b) |
  | Dateispeicher      | Speicherung/Verwaltung von `.fit`-Dateien | Vertragserfüllung (Art. 6 Abs. 1 b) |
  | Netzwerkzugriff    | Karten-Downloads, Prüfung auf neue Kartendaten, Intervals.icu-Upload und -Abruf | Berechtigte Interessen (Art. 6 Abs. 1 f) |
 
@@ -100,4 +101,4 @@ Die App ist **offline-zentriert**. Online-Verbindungen werden nur für notwendig
 
 ### Hinweis für Nutzer
 - **Keine automatisierte Entscheidungsfindung/Profiling** (Art. 22 DSGVO).
-- **Keine Pflicht zur Bereitstellung**: Ohne Standortfreigabe sind Kernfunktionen nicht nutzbar.
+- **Keine Pflicht zur Bereitstellung**: Ohne Standortfreigabe sind Aufzeichnungen draußen und die Navigation nicht nutzbar.
